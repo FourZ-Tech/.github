@@ -1,5 +1,0 @@
-# FourZ Tech
-
-> Powered with 
-
----
